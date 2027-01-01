@@ -62,6 +62,9 @@ pip install -r requirements.txt
 
 # Run the basic OAuth-protected example
 python examples/python/basic_auth_server.py
+
+# Run the tests
+python -m pytest
 ```
 
 The `examples/` directory contains runnable demos of each pattern. Start there.
