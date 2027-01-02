@@ -13,9 +13,9 @@
 
 The [MCP specification](https://modelcontextprotocol.io) gives you the protocol. It does not tell you what to do when you ship it behind real OAuth, real multi-tenant authorization, real audit requirements, and real production observability.
 
-This repository is the missing layer: **opinionated, production-tested reference patterns** for the things every enterprise MCP deployment has to solve.
+This repository is the missing layer: **opinionated reference patterns** for the things every enterprise MCP deployment has to solve.
 
-The patterns are generalized from production MCP work and are applicable across enterprise contexts. They are not a framework — take what is useful, leave the rest, audit before deploying.
+The patterns are generic and apply across enterprise contexts. The examples use made-up data. They are not a framework — take what is useful, leave the rest, audit before deploying.
 
 ---
 
@@ -94,7 +94,7 @@ mcp-enterprise-patterns/
 
 ## Project status
 
-This is **early alpha**. Built in public alongside the production systems that generated the patterns.
+This is **early alpha**.
 
 - Authorization patterns: documented + Python examples shipping
 - Observability patterns: in progress
